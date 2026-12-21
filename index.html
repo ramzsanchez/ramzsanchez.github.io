@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramil Regen Sanchez</title>
+<meta name="description" content="Full-stack developer working on the NEMSU Student Information System, phishing detection and Tagalog language models.">
+<meta property="og:title" content="Ramil Regen Sanchez">
+<meta property="og:description" content="Full-stack developer. Student information systems, phishing detection and Tagalog language models.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ramzsanchez.github.io/">
+<meta name="theme-color" content="#0f1a17">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght,SHRP@100..900,0..100&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-tone="green">
+<a class="skip" href="#work">Skip to work</a>
+
+<header>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#background">Background</a>
+    <a href="#contact">Contact</a>
+    <a href="https://github.com/ramzsanchez">GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" data-tone="green">
+    <h1 id="name" aria-label="Ramil Regen Sanchez"><span>Ramil</span> <span>Regen</span> <span>Sanchez</span></h1>
+    <div class="intro">
+      <p class="lead">Full-stack developer. I help build the student information system at North Eastern Mindanao State University, and I made a browser extension that stops phishing sites.</p>
+      <p class="hint">Touch a letter in my name and it swaps for a look-alike from another alphabet. Phishing sites use the same trick in web addresses, and <a href="#bantay">Bantay catches it</a>.</p>
+    </div>
+  </section>
+
+  <section class="sis" id="work" data-tone="green">
+    <div class="head">
+      <h2>NEMSU SIS</h2>
+      <div>
+        <p class="lead">The Student Information System of North Eastern Mindanao State University takes a student from first application to graduation.</p>
+        <p>I have been one of its developers since August 2025. I work across the whole stack, mostly on the parts of the journey below.</p>
+        <p class="stack">Laravel, Inertia, Vue, TypeScript, Tailwind CSS</p>
+        <p><a class="go" href="https://sis.nemsu.edu.ph">Visit sis.nemsu.edu.ph</a></p>
+      </div>
+    </div>
+    <ol class="route" id="route">
+      <li><h3>Verify</h3><p>Identity checks at registration, now in development. Text recognition with PaddleOCR compares the name on a birth certificate with the one the applicant typed, and unclear matches go to staff. A selfie liveness check, built on OpenCV and its YuNet face detector, looks for a real person in front of the camera.</p></li>
+      <li><h3>Apply</h3><p>Multi-step admission forms for undergraduate, graduate, law and doctorate applicants, with document uploads and progress the applicant can follow.</p></li>
+      <li><h3>Examine</h3><p>Entrance exam bookings, venues and schedules, then score sheets and results.</p></li>
+      <li><h3>Credit</h3><p>Transcript records for transferees, with a review that matches past courses to the new curriculum.</p></li>
+      <li><h3>Shift</h3><p>Requests to change program, passed from office to office with their own credit review.</p></li>
+      <li><h3>Graduate</h3><p>Pre-evaluation, program endorsement and graduation applications, with a queue for the registrar.</p></li>
+    </ol>
+  </section>
+
+  <section class="bantay" id="bantay" data-tone="wine">
+    <div class="head">
+      <h2>Bantay</h2>
+      <div>
+        <p class="lead">A Chrome extension that stops phishing and typosquatting sites before they load. The name is Filipino for “guard”.</p>
+        <p>It compares each address with a list of protected sites, including Philippine banks, e-wallets and government services. Everything runs on the device.</p>
+        <p class="stack">TypeScript, WXT, Preact, Manifest V3</p>
+        <p><a class="go" href="https://github.com/ramzsanchez/bantay-extension">Read the code</a></p>
+      </div>
+    </div>
+    <div class="checker">
+      <label for="addr">Type an address, or try one of these</label>
+      <input id="addr" type="text" inputmode="url" value="gcahs.com" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="note">
+      <div class="tries" id="tries"></div>
+      <p id="verdict" role="status"></p>
+      <p class="note" id="note">This is a simplified check against eight sites, running on this page. Nothing you type is sent anywhere.</p>
+    </div>
+  </section>
+
+  <section class="thesis" data-tone="plum">
+    <div class="head">
+      <h2>Tagalog hate speech</h2>
+      <div>
+        <p class="lead">My undergraduate thesis at Caraga State University, with Jemuel Gen Medroso and Prince Lloyd Cagampang. Two models that are fair alone do much better as a pair.</p>
+        <p>We trained XGBoost and RoBERTa on Filipino tweets, then stacked them with logistic regression.</p>
+        <p class="stack">Python, PyTorch, Transformers, scikit-learn, XGBoost</p>
+        <p class="links"><a class="go" href="https://github.com/ramzsanchez/Tagalog-Hate-Speech-Detection">Read the code</a> <a class="go" href="https://huggingface.co/ramgensanchez/XRoBERTa-SLR-Tagalog-Hate-Speech">Get the model</a></p>
+      </div>
+    </div>
+    <div class="scores">
+      <div class="metrics" id="metrics" role="group" aria-label="Measure"></div>
+      <div id="bars"></div>
+    </div>
+  </section>
+
+  <section class="small" data-tone="green">
+    <h2>Two small Vue apps</h2>
+    <div class="pair">
+      <article>
+        <div class="timer">
+          <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="94"/><circle id="ring" cx="100" cy="100" r="94" pathLength="1"/></svg>
+          <div><output id="clock">25:00</output>
+          <p><button id="start" type="button">Start</button> <button id="reset" type="button">Reset</button></p></div>
+        </div>
+        <h3>Pomodoro</h3>
+        <p>A 25-minute focus timer.</p>
+        <p class="links"><a class="go" href="https://ramzsanchez.github.io/vue-pomodoro/">Open the app</a> <a class="go" href="https://github.com/ramzsanchez/vue-pomodoro">Code</a></p>
+      </article>
+      <article>
+        <div class="todo">
+          <form id="form"><label class="vh" for="task">New task</label><input id="task" type="text" placeholder="What will you do today?" autocomplete="off" maxlength="60"><button>Add</button></form>
+          <ul id="tasks"></ul>
+        </div>
+        <h3>To do</h3>
+        <p>A task list with animated entries.</p>
+        <p class="links"><a class="go" href="https://ramzsanchez.github.io/vue-todo/">Open the app</a> <a class="go" href="https://github.com/ramzsanchez/vue-todo">Code</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="background" id="background" data-tone="green">
+    <h2>Background</h2>
+    <dl>
+      <div><dt>2025 to now</dt><dd><b>North Eastern Mindanao State University</b>Developer on the Student Information System</dd></div>
+      <div><dt>2024 to 2025</dt><dd><b>Butuan Doctors’ College</b>IT staff and developer</dd></div>
+      <div><dt>2022 to 2023</dt><dd><b>Philippine Science High School, Caraga Region Campus</b>Intern, built a school records system</dd></div>
+      <div><dt>2023</dt><dd><b>Caraga State University</b>BS in Computer Science, thesis on Tagalog hate speech detection</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer id="contact" data-tone="wine">
+  <p class="big"><a href="mailto:ramilregensanchez@gmail.com">Email me</a></p>
+  <p class="lead">ramilregensanchez@gmail.com</p>
+  <p class="links"><a class="go" href="https://github.com/ramzsanchez">GitHub</a> <a class="go" href="https://huggingface.co/ramgensanchez">Hugging Face</a> <a class="go" href="https://ramzsanchez.github.io/ramgen-portfolio/">My previous portfolio</a></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
