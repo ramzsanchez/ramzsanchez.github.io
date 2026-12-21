@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ramil Regen Sanchez</title>
-<meta name="description" content="Full-stack developer working on the NEMSU Student Information System, phishing detection and Tagalog language models.">
+<meta name="description" content="Full-stack developer working on the NEMSU Student Information System, computer vision, phishing detection and Tagalog language models.">
 <meta property="og:title" content="Ramil Regen Sanchez">
-<meta property="og:description" content="Full-stack developer. Student information systems, phishing detection and Tagalog language models.">
+<meta property="og:description" content="Full-stack developer. Student information systems, computer vision, phishing detection and Tagalog language models.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ramzsanchez.github.io/">
 <meta name="theme-color" content="#0f1a17">
@@ -33,7 +33,7 @@
   <section class="hero" data-tone="green">
     <h1 id="name" aria-label="Ramil Regen Sanchez"><span>Ramil</span> <span>Regen</span> <span>Sanchez</span></h1>
     <div class="intro">
-      <p class="lead">Full-stack developer. I help build the student information system at North Eastern Mindanao State University, and I made a browser extension that stops phishing sites.</p>
+      <p class="lead">Full-stack developer. I help build the student information system at North Eastern Mindanao State University, and I use computer vision and machine learning in projects of my own.</p>
       <p class="hint">Touch a letter in my name and it swaps for a look-alike from another alphabet. Phishing sites use the same trick in web addresses, and <a href="#bantay">Bantay catches it</a>.</p>
     </div>
   </section>
@@ -75,6 +75,26 @@
       <div class="tries" id="tries"></div>
       <p id="verdict" role="status"></p>
       <p class="note" id="note">This is a simplified check against eight sites, running on this page. Nothing you type is sent anywhere.</p>
+    </div>
+  </section>
+
+  <section class="rally" id="rally-cut" data-tone="court">
+    <div class="head">
+      <h2>Rally Cut</h2>
+      <div>
+        <p class="lead">An app that cuts the dead time out of table tennis videos. It uses computer vision to follow the ball and keep only the rallies.</p>
+        <p>OpenCV compares neighbouring frames and picks out the small shapes that moved. A tracker follows them until one flies like a ball, and the sound of paddle hits backs it up. Everything runs on your own computer.</p>
+        <p>It is an early version, made for a camera that stays still. It can also load BlurBall, a published neural network for tracking the ball, though I have yet to test that with its trained weights.</p>
+        <p class="stack">Python, OpenCV, NumPy, PyTorch, FastAPI, ffmpeg</p>
+        <p><a class="go" href="https://github.com/ramzsanchez/rally-cut">Read the code</a></p>
+      </div>
+    </div>
+    <div class="court">
+      <div class="metrics"><span id="views" role="group" aria-label="View"></span> <button id="play" type="button">Pause</button></div>
+      <canvas id="match" role="img" aria-label="A drawn table tennis match with the detected ball marked"></canvas>
+      <canvas id="strip" role="img" aria-label="Timeline of ball activity, with the rallies highlighted"></canvas>
+      <p id="seeing"></p>
+      <p class="note">The match is drawn, but the tracking is real: a small version of the app’s motion tracker is reading the pixels on this page.</p>
     </div>
   </section>
 

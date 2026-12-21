@@ -3,6 +3,7 @@
 * { box-sizing: border-box; min-width: 0; margin: 0; }
 body { --bg: #0f1a17; background: var(--bg); color: var(--ink); font: 300 17px/1.6 Geologica, "Segoe UI", system-ui, sans-serif; overflow-x: clip; transition: --bg .9s ease; }
 body[data-tone=wine] { --bg: #241217; }
+body[data-tone=court] { --bg: #0d1c2a; }
 body[data-tone=plum] { --bg: #1b1628; }
 a { color: inherit; text-underline-offset: .25em; text-decoration-thickness: 1px; }
 :focus-visible { outline: 2px solid var(--flag); outline-offset: 4px; border-radius: 2px; }
@@ -72,6 +73,15 @@ button:hover { color: var(--flag); }
 .swap { animation: swap .5s var(--ease); }
 @keyframes swap { from { opacity: 0; transform: translateY(12px); } }
 .note { font-size: 15px; margin-top: 14px; max-width: 60ch; }
+
+/* Ball tracking */
+.court { margin-top: clamp(48px, 9vh, 110px); }
+.court .metrics { justify-content: space-between; }
+#views { display: flex; gap: 28px; }
+canvas { display: block; width: 100%; }
+#match { aspect-ratio: 480 / 210; }
+#strip { height: 64px; margin-top: 12px; }
+#seeing { margin-top: 18px; font-size: clamp(19px, 1.55vw, 23px); line-height: 1.45; min-height: 2.9em; max-width: 44em; }
 
 /* Scores */
 .scores { margin-top: clamp(48px, 9vh, 110px); }
